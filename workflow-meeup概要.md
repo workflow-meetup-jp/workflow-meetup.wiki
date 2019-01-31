@@ -18,6 +18,7 @@ bioinformaticsにおけるworkflowの効率化
    1. RNA-seqのワークフロー (やすみずさんのprojectへのlink)
 
 1. CIなどDevOps
+   1. ハンズオン?
    1. software packaging 主にPythonかRか
 
 1. オンプレ管理
