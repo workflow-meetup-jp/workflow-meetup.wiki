@@ -5,7 +5,7 @@ bioinformaticsにおけるworkflowの効率化
 ## ワーキンググループ? (各興味グループ)
 
 1. クラウド有効活用
-   1. hotsub (E-Cellでもhotsub的なことしたいと思ってるコード箇所へのlink)
+   1. hotsub的なもの (これが研究系でのクラウド利用の一番の課題)
    1. ハンズオン
    1. Docker
 
