@@ -22,3 +22,4 @@ bioinformaticsにおけるworkflowの効率化
    1. software packaging 主にPythonかRか
 
 1. オンプレ管理
+   1. ハンズオン?
