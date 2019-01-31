@@ -15,6 +15,7 @@ bioinformaticsにおけるworkflowの効率化
 
 1. ワークフローDSLの有効活用
    1. CWL
+   1. RNA-seqのワークフロー (やすみずさんのprojectへのlink)
 
 1. CIなどDevOps
    1. software packaging 主にPythonかRか
