@@ -13,8 +13,8 @@ bioinformaticsにおけるworkflowの効率化
    1. bioruby
    1. Cytoscape
 
-1. ワークフローDSLの有効活用
-   1. CWL
+1. ワークフロー
+   1. DSLの有効活用 (代表がCWL)
    1. RNA-seqのワークフロー (やすみずさんのprojectへのlink)
 
 1. CIなどDevOps
