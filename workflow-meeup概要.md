@@ -8,6 +8,7 @@ bioinformaticsにおけるworkflowの効率化
    1. hotsub的なもの (これが研究系でのクラウド利用の一番の課題?)
    1. ハンズオン
    1. Docker
+   1. 契約ハック
 
 1. オープンバイオ
    1. bioruby
