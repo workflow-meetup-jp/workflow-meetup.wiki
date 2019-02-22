@@ -15,7 +15,7 @@
 
 具体例:
 - 解析ワークフロー
-    - Common Workflow Language, Nextflow, スクリプト言語 (シェル, Python, Ruby), ...
+    - Common Workflow Language, Nextflow, スクリプト言語 (シェルスクリプト, Python, Ruby), ...
     - 解析の前処理
         - アノテーション
         - クリーニング
