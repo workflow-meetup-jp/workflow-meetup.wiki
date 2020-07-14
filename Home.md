@@ -2,4 +2,4 @@ Welcome to the workflow-meetup wiki!
 
 次回
 
-[28th Workflow Meetup 2020-05-01(Fri) 13:00-19:00(JST) @オンライン開催](./20200501)
+[31th Workflow Meetup 2020-08-03(Mon) 13:00-19:00(JST) @オンライン開催](./20200803)
